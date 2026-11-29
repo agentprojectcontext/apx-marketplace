@@ -995,6 +995,16 @@
     },
     {
       "id": "hon-readonly",
+      "version": "0.3.7",
+      "apx": "2.16.0",
+      "archive": {
+        "url": "https://marketplace.apxagent.app/packages/hon-readonly/0.3.7/0d21bbf901b52dc59c8c4217f5d58872644adb5b0fe6cbacec35033f69f8f970.apxext",
+        "sha256": "0d21bbf901b52dc59c8c4217f5d58872644adb5b0fe6cbacec35033f69f8f970"
+      },
+      "content_hash": "76f18347e3c6a6e8"
+    },
+    {
+      "id": "hon-readonly",
       "version": "0.3.6",
       "apx": "2.16.0",
       "archive": {
